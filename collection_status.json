@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "start": "2002-01",
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-02",
   "mode": "live collection",
-  "generated_at": "2026-11-28T18:01:32.665672+00:00",
-  "observations": 75596,
+  "generated_at": "2026-12-02T07:39:21.492512+00:00",
+  "observations": 75673,
   "series": 163,
   "workbook": "HK_Residential_Data.xlsx",
   "source_runs": [
@@ -15,22 +15,22 @@
     },
     {
       "source": "landreg",
-      "observations": 3278,
+      "observations": 3285,
       "status": "Collected"
     },
     {
       "source": "hkma",
-      "observations": 8439,
+      "observations": 8481,
       "status": "Collected"
     },
     {
       "source": "rates",
-      "observations": 43873,
+      "observations": 43891,
       "status": "Collected"
     },
     {
       "source": "mortgage_estimates",
-      "observations": 2980,
+      "observations": 2990,
       "status": "Calculated",
       "method": "https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md",
       "registration_lag_months": 1,
@@ -40,33 +40,37 @@
   "errors": [],
   "rate_release_notes": [],
   "hkma_collection": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-12-02",
     "survey": {
-      "latest_announced_period": "2026-09",
+      "latest_announced_period": "2026-10",
       "first_period": "2001-12",
-      "last_period": "2026-09",
-      "observations": 5514,
+      "last_period": "2026-10",
+      "observations": 5547,
       "source_counts": {
         "api": 5514,
         "workbook": 0,
-        "pdf": 0,
+        "pdf": 33,
         "retained": 0
       },
-      "recovery_events": [],
+      "recovery_events": [
+        "Official workbook used for API/history gaps"
+      ],
       "errors": []
     },
     "money": {
-      "latest_announced_period": "2026-09",
+      "latest_announced_period": "2026-10",
       "first_period": "2001-12",
-      "last_period": "2026-09",
-      "observations": 2682,
+      "last_period": "2026-10",
+      "observations": 2691,
       "source_counts": {
         "api": 2682,
         "workbook": 0,
-        "pdf": 0,
+        "pdf": 9,
         "retained": 0
       },
-      "recovery_events": [],
+      "recovery_events": [
+        "Official workbook used for API/history gaps"
+      ],
       "errors": []
     },
     "negative": {

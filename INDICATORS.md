@@ -1,6 +1,6 @@
 # 全部指标字典 / Complete indicator guide
 
-本次发布共 **163 个指标**；自动生成时间：`2026-11-28T18:01:32.665672+00:00`。
+本次发布共 **163 个指标**；自动生成时间：`2026-12-02T07:39:21.492512+00:00`。
 每个 ID 都有独立说明。日期范围只统计非空值；范围内仍可能缺期。
 官方数据与推算共存在同一数据集：用 status、flags、note 区分。
 
@@ -29,9 +29,9 @@
 
 - 名称：全部楼宇买卖合约登记宗数
 - 含义：住宅和非住宅楼宇买卖合约的登记宗数，排除土地买卖；使用文书宗数而非涉及单位数。
-- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Published；标记：`无`。
-- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
+- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Published；标记：`无`。
+- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
 - 源表／计算表：Consolidated Monthly Statistics, Table 1, item 1；字段／公式：Number of Urban deeds received for registration (ASP Building Units) + Number of New Territories deeds received for registration (ASP Building Units)。
 - 口径备注：全部楼宇买卖合约登记文书份数；包含住宅及非住宅，不含土地买卖合约。不是涉及单位数；市区及新界文书份数相加。登记月不一定是成交月。
 
@@ -59,21 +59,21 @@
 
 - 名称：住宅楼宇买卖合约登记宗数
 - 含义：住宅楼宇买卖合约登记宗数；登记时间不一定是成交时间。这里统计合约份数，不是贷款宗数。
-- 单位：`份`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Published；标记：`无`。
-- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_agt-pri/agt-primary/t1.json)
-- 源表／计算表：见来源文件；字段／公式：住宅楼宇买卖合约登记宗数。
-- 口径备注：直接使用土地注册处公布的住宅分项或合计；统计月份为送交登记月份，并非签约月份；非所有楼宇口径。金额为官方按百万港元公布的数值，分项四舍五入可能不等于合计。不包括尚受转售限制的资助出售住宅；已补地价并解除限制者按官方定义纳入。官方JSON未提供最初发布日期；HTTP最后修改时间不能视为发布日期。as_of只筛选观察月份，数据采用抓取时官网最新修订值。 来源HTTP最后修改：Tue, 10 Nov 2026 04:00:03 GMT。
+- 单位：`份`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Published；标记：`无`。
+- 最新记录来源：香港土地注册处。[来源 1](https://gia.info.gov.hk/general/202612/02/P2026120200337_557792_1_1796186555044.pdf)
+- 源表／计算表：5；字段／公式：Table 5, page 5。
+- 口径备注：Official Land Registry monthly annex: residential registration totals, not all-building totals. Consideration is published in HKD million, not the rounded headline billions. This annex does not publish the primary/secondary breakdown; missing components are not estimated. Registration month may follow the transaction month. Restricted subsidised units are excluded under official definitions.
 
 ### `hk_residential_sales_value`
 
 - 名称：住宅楼宇买卖合约登记金额
 - 含义：住宅楼宇买卖合约登记金额；登记时间不一定是成交时间。金额是物业买卖价而非贷款额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Published；标记：`无`。
-- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_agt-pri/agt-primary/t2.json)
-- 源表／计算表：见来源文件；字段／公式：住宅楼宇买卖合约登记金额。
-- 口径备注：直接使用土地注册处公布的住宅分项或合计；统计月份为送交登记月份，并非签约月份；非所有楼宇口径。金额为官方按百万港元公布的数值，分项四舍五入可能不等于合计。不包括尚受转售限制的资助出售住宅；已补地价并解除限制者按官方定义纳入。官方JSON未提供最初发布日期；HTTP最后修改时间不能视为发布日期。as_of只筛选观察月份，数据采用抓取时官网最新修订值。 来源HTTP最后修改：Tue, 10 Nov 2026 04:00:03 GMT。
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Published；标记：`无`。
+- 最新记录来源：香港土地注册处。[来源 1](https://gia.info.gov.hk/general/202612/02/P2026120200337_557792_1_1796186555044.pdf)
+- 源表／计算表：5；字段／公式：Table 5, page 5。
+- 口径备注：Official Land Registry monthly annex: residential registration totals, not all-building totals. Consideration is published in HKD million, not the rounded headline billions. This annex does not publish the primary/secondary breakdown; missing components are not estimated. Registration month may follow the transaction month. Restricted subsidised units are excluded under official definitions.
 
 ### `hk_residential_secondary_sales_count`
 
@@ -933,79 +933,79 @@
 
 - 名称：Bank purchase average loan: amount estimate
 - 含义：银行扣除转按后的推算金额除以推算宗数，作为每笔贷款均额。
-- 单位：`HKD million per loan`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：bank purchase amount estimate / bank purchase count estimate; LR=2026-10; HKMA=2026-09。
+- 单位：`HKD million per loan`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：bank purchase amount estimate / bank purchase count estimate; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: bank purchase amount estimate / bank purchase count estimate. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_mortgage_approved_amount@t-1, hk_mortgage_approved_count@t-1, hk_mortgage_approved_refinancing_amount@t-1, hk_mortgage_approved_refinancing_count@t-1, hk_mortgage_drawn_amount@t-1, hk_mortgage_drawn_count@t-1. Monthly allocation trial, not observed money-lender lending. Residential sales mix proxies mortgage mix; registrations and drawdowns differ. Refinancing removed only from banks; residual may include bank refinancing, other lenders, developer-related lending and timing/scope differences. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_bank_mortgage_purchase_drawn_amount_estimate`
 
 - 名称：Bank excluding refinancing: amount estimate
 - 含义：用当月转按批核金额占比，从银行提款总额中扣除推算转按金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：bank drawn amount[t-1] * (1 - refinancing amount share[t-1]); LR=2026-10; HKMA=2026-09。
+- 单位：`HKD million`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：bank drawn amount[t-1] * (1 - refinancing amount share[t-1]); LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: bank drawn amount[t-1] * (1 - refinancing amount share[t-1]). LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_mortgage_approved_amount@t-1, hk_mortgage_approved_refinancing_amount@t-1, hk_mortgage_drawn_amount@t-1. Monthly allocation trial, not observed money-lender lending. Residential sales mix proxies mortgage mix; registrations and drawdowns differ. Refinancing removed only from banks; residual may include bank refinancing, other lenders, developer-related lending and timing/scope differences. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_bank_mortgage_purchase_drawn_count_estimate`
 
 - 名称：Bank excluding refinancing: count estimate
 - 含义：用当月转按批核宗数占比，从银行提款总宗数中扣除推算转按宗数。
-- 单位：`estimated loans`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：bank drawn count[t-1] * (1 - refinancing count share[t-1]); LR=2026-10; HKMA=2026-09。
+- 单位：`estimated loans`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：bank drawn count[t-1] * (1 - refinancing count share[t-1]); LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: bank drawn count[t-1] * (1 - refinancing count share[t-1]). LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_mortgage_approved_count@t-1, hk_mortgage_approved_refinancing_count@t-1, hk_mortgage_drawn_count@t-1. Monthly allocation trial, not observed money-lender lending. Residential sales mix proxies mortgage mix; registrations and drawdowns differ. Refinancing removed only from banks; residual may include bank refinancing, other lenders, developer-related lending and timing/scope differences. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_bank_mortgage_refinancing_amount_share`
 
 - 名称：Bank refinancing share of approvals: amount
 - 含义：当月银行转按批核金额占总批核金额的比重，用于金额试算。
-- 单位：`fraction`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Calculated；标记：`CALCULATED;REGISTRATION_LAG_ASSUMED_1M`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：refinancing approved amount / total approved amount; LR=2026-10; HKMA=2026-09。
+- 单位：`fraction`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Calculated；标记：`CALCULATED;REGISTRATION_LAG_ASSUMED_1M`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：refinancing approved amount / total approved amount; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: refinancing approved amount / total approved amount. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_mortgage_approved_amount@t-1, hk_mortgage_approved_refinancing_amount@t-1. Calculated ratio of official inputs from the indicated source month. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_bank_mortgage_refinancing_count_share`
 
 - 名称：Bank refinancing share of approvals: count
 - 含义：当月银行转按批核宗数占总批核宗数的比重，用于宗数试算。
-- 单位：`fraction`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Calculated；标记：`CALCULATED;REGISTRATION_LAG_ASSUMED_1M`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：refinancing approved count / total approved count; LR=2026-10; HKMA=2026-09。
+- 单位：`fraction`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Calculated；标记：`CALCULATED;REGISTRATION_LAG_ASSUMED_1M`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：refinancing approved count / total approved count; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: refinancing approved count / total approved count. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_mortgage_approved_count@t-1, hk_mortgage_approved_refinancing_count@t-1. Calculated ratio of official inputs from the indicated source month. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_money_lender_mortgage_amount_estimate`
 
 - 名称：Money-lender residual: amount scenario
 - 含义：住宅按揭金额情景减银行扣除转按后的推算金额；假设非银行每笔贷款均额与银行相同。
-- 单位：`HKD million`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Estimated；标记：`APPROVAL_MIX_PROXY;BANK_AVERAGE_LOAN_SIZE_ASSUMED;CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M;SALES_MIX_PROXY;UNIDENTIFIED_LENDER_RESIDUAL`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority / 香港土地注册处。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new) · [来源 2](https://www.landreg.gov.hk/json/monthly_agt-pri/agt-primary/t1.json) · [来源 3](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential total amount scenario - bank purchase amount estimate; LR=2026-10; HKMA=2026-09。
+- 单位：`HKD million`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Estimated；标记：`APPROVAL_MIX_PROXY;BANK_AVERAGE_LOAN_SIZE_ASSUMED;CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M;SALES_MIX_PROXY;UNIDENTIFIED_LENDER_RESIDUAL`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority / 香港土地注册处。[来源 1](https://gia.info.gov.hk/general/202612/02/P2026120200337_557792_1_1796186555044.pdf) · [来源 2](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf) · [来源 3](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential total amount scenario - bank purchase amount estimate; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: residential total amount scenario - bank purchase amount estimate. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_all_building_sales_count@t, hk_all_property_mortgage_deeds_count@t, hk_mortgage_approved_amount@t-1, hk_mortgage_approved_count@t-1, hk_mortgage_approved_refinancing_amount@t-1, hk_mortgage_approved_refinancing_count@t-1, hk_mortgage_drawn_amount@t-1, hk_mortgage_drawn_count@t-1, hk_residential_sales_count@t. Monthly allocation trial, not observed money-lender lending. Residential sales mix proxies mortgage mix; registrations and drawdowns differ. Refinancing removed only from banks; residual may include bank refinancing, other lenders, developer-related lending and timing/scope differences. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_money_lender_mortgage_count_estimate`
 
 - 名称：Money-lender residual: count estimate
 - 含义：住宅按揭推算宗数减银行扣除转按后的推算宗数；差额仍可含银行转按及口径差异。
-- 单位：`estimated loans`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M;SALES_MIX_PROXY;UNIDENTIFIED_LENDER_RESIDUAL`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority / 香港土地注册处。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new) · [来源 2](https://www.landreg.gov.hk/json/monthly_agt-pri/agt-primary/t1.json) · [来源 3](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential total count estimate - bank purchase count estimate; LR=2026-10; HKMA=2026-09。
+- 单位：`estimated loans`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Estimated；标记：`APPROVAL_MIX_PROXY;CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M;SALES_MIX_PROXY;UNIDENTIFIED_LENDER_RESIDUAL`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority / 香港土地注册处。[来源 1](https://gia.info.gov.hk/general/202612/02/P2026120200337_557792_1_1796186555044.pdf) · [来源 2](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf) · [来源 3](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential total count estimate - bank purchase count estimate; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: residential total count estimate - bank purchase count estimate. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_all_building_sales_count@t, hk_all_property_mortgage_deeds_count@t, hk_mortgage_approved_count@t-1, hk_mortgage_approved_refinancing_count@t-1, hk_mortgage_drawn_count@t-1, hk_residential_sales_count@t. Monthly allocation trial, not observed money-lender lending. Residential sales mix proxies mortgage mix; registrations and drawdowns differ. Refinancing removed only from banks; residual may include bank refinancing, other lenders, developer-related lending and timing/scope differences. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_mortgage_applications`
 
 - 名称：New mortgage applications
 - 含义：银行在当月接获的新住宅按揭申请宗数；申请未必获批或提款。
-- 单位：`applications`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`applications`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_app_received。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1013,9 +1013,9 @@
 
 - 名称：New mortgage loans approved: amount
 - 含义：银行当月新批出的住宅按揭金额，包含一手、二手和转按；不是实际提款。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_amt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1023,19 +1023,19 @@
 
 - 名称：Average size of new approved mortgages
 - 含义：银行当月新批住宅按揭的平均每笔金额；不是平均楼价。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_avg_size。
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：2.c. Average size。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_approved_count`
 
 - 名称：New mortgage loans approved: count
 - 含义：银行当月新批出的住宅按揭宗数，包含一手、二手和转按。
-- 单位：`loans`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1043,19 +1043,19 @@
 
 - 名称：Loan-to-value ratio of new approved mortgages
 - 含义：银行当月新批住宅按揭的贷款额与物业价值比率（按揭成数）。
-- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_lv_ratio。
+- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：2.d. Loan-to-value ratio (%)。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_approved_primary_amount`
 
 - 名称：Primary-market mortgage approvals: amount
 - 含义：银行当月批出的一手住宅购房按揭金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_pt_amt_pri。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1063,9 +1063,9 @@
 
 - 名称：Primary-market mortgage approvals: count
 - 含义：银行当月批出的一手住宅购房按揭宗数。
-- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_pt_primkt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1073,9 +1073,9 @@
 
 - 名称：Refinancing mortgage approvals: amount
 - 含义：银行当月批出的转按／再融资贷款金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_pt_amt_refin。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1083,9 +1083,9 @@
 
 - 名称：Refinancing mortgage approvals: count
 - 含义：银行当月批出的转按／再融资贷款宗数。
-- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_pt_refin。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1093,9 +1093,9 @@
 
 - 名称：Secondary-market mortgage approvals: amount
 - 含义：银行当月批出的二手住宅购房按揭金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_pt_amt_sec。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1103,9 +1103,9 @@
 
 - 名称：Secondary-market mortgage approvals: count
 - 含义：银行当月批出的二手住宅购房按揭宗数。
-- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_pt_secmkt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1113,39 +1113,39 @@
 
 - 名称：Contractual life of new approved mortgages
 - 含义：银行当月新批住宅按揭的合约还款年期，原始单位为月。
-- 单位：`months`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_contra_life。
+- 单位：`months`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：2.e. Contractual life (months)。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_approved_undrawn_amount`
 
 - 名称：Mortgages approved during month but not drawn: amount
 - 含义：当月新批出但尚未提款的住宅按揭金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_undrawn_amt。
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：2.h. New loans approved during the month but not yet drawn: Value。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_approved_undrawn_count`
 
 - 名称：Mortgages approved during month but not drawn: count
 - 含义：当月新批出但尚未提款的住宅按揭宗数。
-- 单位：`loans`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_undrawn。
+- 单位：`loans`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：2.h. New loans approved during the month but not yet drawn: Number。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_cofinancing_approved_amount`
 
 - 名称：Approved co-financed mortgages: amount
 - 含义：当月新批共同融资住宅按揭的银行部分金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_cofin_amt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1153,9 +1153,9 @@
 
 - 名称：Approved co-financed mortgages: count
 - 含义：当月新批共同融资住宅按揭的宗数。
-- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_approved_cofin。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1163,9 +1163,9 @@
 
 - 名称：Government co-financing: outstanding amount
 - 含义：与政府房屋贷款计划共同融资的未偿还住宅贷款中，银行部分的余额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：outstanding_loans_cofin_gf_amt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1173,9 +1173,9 @@
 
 - 名称：Government co-financing: outstanding loans
 - 含义：与政府房屋贷款计划共同融资的未偿还住宅贷款宗数。
-- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：outstanding_loans_cofin_gf。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1183,9 +1183,9 @@
 
 - 名称：Private co-financing: outstanding amount
 - 含义：与私人部门共同融资的未偿还住宅贷款中，银行部分的余额；不能当作财务公司放款金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：outstanding_loans_cofin_ps_amt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1193,9 +1193,9 @@
 
 - 名称：Private co-financing: outstanding loans
 - 含义：与私人部门共同融资的未偿还住宅贷款宗数；不能当作财务公司独立贷款宗数。
-- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：outstanding_loans_cofin_ps。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1203,9 +1203,9 @@
 
 - 名称：Mortgage delinquency ratio: more than 3 months
 - 含义：逾期超过三个月的住宅按揭贷款比率。
-- 单位：`%`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`%`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：delinquency_ratio。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1213,19 +1213,19 @@
 
 - 名称：Mortgage delinquency ratio: more than 6 months
 - 含义：逾期超过六个月的住宅按揭贷款比率。
-- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：delinquency_ratio_6mth。
+- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：4.c. Delinquency ratio (%): More than 6 months。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_drawn_amount`
 
 - 名称：New mortgage loans drawn down: amount
 - 含义：银行当月实际提取的住宅按揭金额；公开总量未按购房和转按分拆。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_drawn_amt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1233,9 +1233,9 @@
 
 - 名称：New mortgage loans drawn down: count
 - 含义：银行当月实际提取的住宅按揭宗数；与同月批核或登记并非同一批贷款。
-- 单位：`loans`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`loans`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：new_loans_drawn。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1243,9 +1243,9 @@
 
 - 名称：Outstanding residential mortgage loans
 - 含义：月末未偿还住宅按揭贷款余额；这是存量，不能把各月余额相加作新增贷款。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
 - 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：outstanding_loans_amt。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
@@ -1253,60 +1253,60 @@
 
 - 名称：New approved mortgages priced with reference to BLR
 - 含义：当月新批按揭中以最优惠贷款利率（BLR／P）定价的占比；不是利率水平。
-- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：ir_new_loans_approved_blr。
+- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：6.b. With reference to Best Lending Rate (BLR)。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_pricing_fixed_share`
 
 - 名称：New approved mortgages with fixed rates
 - 含义：当月新批按揭中采用固定利率定价的占比。
-- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：ir_new_loans_approved_fixed。
+- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：6.c. Fixed rate。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_pricing_hibor_share`
 
 - 名称：New approved mortgages priced with reference to HIBOR
 - 含义：当月新批按揭中以 HIBOR 定价的占比；不是 HIBOR 利率。
-- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：ir_new_loans_approved_hibor。
+- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：6.a. With reference to Hong Kong Interbank Offered Rate (HIBOR)。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_pricing_other_share`
 
 - 名称：New approved mortgages with other pricing
 - 含义：当月新批按揭中采用其他定价方式的占比。
-- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：ir_new_loans_approved_other。
+- 单位：`%`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：6.d. Others。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_rescheduled_ratio`
 
 - 名称：Rescheduled mortgage loan ratio
 - 含义：经重新安排还款条件的住宅按揭贷款比率。
-- 单位：`%`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：resch_loan_ratio。
+- 单位：`%`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：4.d. Rescheduled loan ratio (%)。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_written_off_12m_amount`
 
 - 名称：Mortgage loans written off over past 12 months
 - 含义：过去十二个月累计撇销的住宅按揭贷款金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：loan_wo_12mth_amt。
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：5.b. Loans written off over the past 12 months: Value。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_mortgage_written_off_12m_ratio`
@@ -1314,49 +1314,49 @@
 - 名称：Past-12-month write-offs as share of average outstanding
 - 含义：过去十二个月撇销金额相对平均未偿还贷款余额的比率。
 - 单位：`%`；频率：`M`；非空值范围：暂无可计算／已发布数值。
-- 最新记录（2026-09-30）状态：Missing；标记：`below_reporting_threshold`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：loan_wo_12mth_pa_outstand_loans。
-- 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
+- 最新记录（2026-10-31）状态：Missing；标记：`below_reporting_threshold`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：5.b. Loans written off over the past 12 months: As % of the average outstanding loans。
+- 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. Source * means less than 0.05%; exact value unavailable. 
 
 ### `hk_mortgage_written_off_amount`
 
 - 名称：Mortgage loans written off during month
 - 含义：银行在当月撇销的住宅按揭贷款金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new)
-- 源表／计算表：HKMA Residential Mortgage Survey / Monthly Statistical Bulletin Table 3.7；字段／公式：loan_wo_amt。
+- 单位：`HKD million`；频率：`M`；非空值范围：2016-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf)
+- 源表／计算表：Residential Mortgage Survey annex；字段／公式：5.a. Value of loans written off during the month。
 - 口径备注：HKMA residential mortgage survey: loans to individuals, including refinancing, excluding specified subsidized housing schemes. Amounts are HKD million; approvals and drawdowns are separate monthly flows; outstanding amounts are month-end stocks. Co-financing includes only reporting institutions' portions, not developer/non-bank top-up loans. LTV and contractual life are weighted by loan amount. Missing values are not filled. 
 
 ### `hk_residential_mortgage_amount_estimate`
 
 - 名称：Residential total: amount scenario
 - 含义：住宅按揭推算宗数乘以银行购房贷款推算均额；金额情景，并非 LR 公布的贷款金额。
-- 单位：`HKD million`；频率：`M`；非空值范围：2017-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Estimated；标记：`APPROVAL_MIX_PROXY;BANK_AVERAGE_LOAN_SIZE_ASSUMED;CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M;SALES_MIX_PROXY`。
-- 最新记录来源：Repository calculation from Hong Kong Monetary Authority / 香港土地注册处。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/banking/residential-mortgage-survey?segment=new) · [来源 2](https://www.landreg.gov.hk/json/monthly_agt-pri/agt-primary/t1.json) · [来源 3](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential total count estimate * bank purchase average loan estimate; LR=2026-10; HKMA=2026-09。
+- 单位：`HKD million`；频率：`M`；非空值范围：2017-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Estimated；标记：`APPROVAL_MIX_PROXY;BANK_AVERAGE_LOAN_SIZE_ASSUMED;CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;REGISTRATION_LAG_ASSUMED_1M;SALES_MIX_PROXY`。
+- 最新记录来源：Repository calculation from Hong Kong Monetary Authority / 香港土地注册处。[来源 1](https://gia.info.gov.hk/general/202612/02/P2026120200337_557792_1_1796186555044.pdf) · [来源 2](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e5a1.pdf) · [来源 3](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential total count estimate * bank purchase average loan estimate; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: residential total count estimate * bank purchase average loan estimate. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_all_building_sales_count@t, hk_all_property_mortgage_deeds_count@t, hk_mortgage_approved_amount@t-1, hk_mortgage_approved_count@t-1, hk_mortgage_approved_refinancing_amount@t-1, hk_mortgage_approved_refinancing_count@t-1, hk_mortgage_drawn_amount@t-1, hk_mortgage_drawn_count@t-1, hk_residential_sales_count@t. Monthly allocation trial, not observed money-lender lending. Residential sales mix proxies mortgage mix; registrations and drawdowns differ. Refinancing removed only from banks; residual may include bank refinancing, other lenders, developer-related lending and timing/scope differences. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_residential_mortgage_count_estimate`
 
 - 名称：Residential total: count estimate
 - 含义：按当月住宅成交宗数占比，把 LR 全物业按揭文书总数分配为住宅按揭宗数的推算。
-- 单位：`estimated loans`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Estimated；标记：`CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;SALES_MIX_PROXY`。
-- 最新记录来源：Repository calculation from 香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_agt-pri/agt-primary/t1.json) · [来源 2](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：LR mortgage deeds * residential sales share; LR=2026-10; HKMA=2026-09。
+- 单位：`estimated loans`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Estimated；标记：`CALCULATED;LR_REFINANCING_NOT_REMOVED;MODEL_ESTIMATE;SALES_MIX_PROXY`。
+- 最新记录来源：Repository calculation from 香港土地注册处。[来源 1](https://gia.info.gov.hk/general/202612/02/P2026120200337_557792_1_1796186555044.pdf) · [来源 2](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：LR mortgage deeds * residential sales share; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: LR mortgage deeds * residential sales share. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_all_building_sales_count@t, hk_all_property_mortgage_deeds_count@t, hk_residential_sales_count@t. Monthly allocation trial, not observed money-lender lending. Residential sales mix proxies mortgage mix; registrations and drawdowns differ. Refinancing removed only from banks; residual may include bank refinancing, other lenders, developer-related lending and timing/scope differences. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ### `hk_residential_sales_share`
 
 - 名称：Residential share of building sale agreements
 - 含义：当月住宅买卖合约宗数除以全部楼宇买卖合约宗数；是成交结构，不是借贷人数占比。
-- 单位：`fraction`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Calculated；标记：`CALCULATED`。
-- 最新记录来源：Repository calculation from 香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_agt-pri/agt-primary/t1.json) · [来源 2](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
-- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential sales count / all building sales count; LR=2026-10; HKMA=2026-09。
+- 单位：`fraction`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Calculated；标记：`CALCULATED`。
+- 最新记录来源：Repository calculation from 香港土地注册处。[来源 1](https://gia.info.gov.hk/general/202612/02/P2026120200337_557792_1_1796186555044.pdf) · [来源 2](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
+- 源表／计算表：Monthly mortgage allocation trial v2; LR registration-month basis；字段／公式：residential sales count / all building sales count; LR=2026-11; HKMA=2026-10。
 - 口径备注：Formula: residential sales count / all building sales count. LR registration month: t; HKMA input month: t-1; assumed registration lag: 1 month(s). Raw inputs: hk_all_building_sales_count@t, hk_residential_sales_count@t. Calculated ratio of official inputs from the indicated source month. Method: https://github.com/Hogan-cyber/Real-Estate-Data/blob/main/docs/MORTGAGE_ESTIMATES.md
 
 ## Mortgage / Mortgage_Registrations
@@ -1365,9 +1365,9 @@
 
 - 名称：建筑按揭／建筑法定押记文书登记宗数
 - 含义：建筑融资按揭／建筑法定押记文书宗数；不是普通住宅按揭总数。
-- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Published；标记：`无`。
-- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
+- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Published；标记：`无`。
+- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
 - 源表／计算表：Consolidated Monthly Statistics, Table 1；字段／公式：Total Number of Urban & New Territories deeds received for registration for Building Mortgages/Building Legal Charges。
 - 口径备注：统计送交登记的文书份数，不是有按揭住宅成交宗数或独立物业数。覆盖住宅、非住宅及土地，未区分银行与非银行、购房与再融资，不能减去银行购房按揭以推算非银行按揭。解除按揭等文书不是新按揭的相反流量，不能相减推算购房按揭。登记月通常滞后文书签立时间；市区及新界分项加总，已核对来源提供的合计。官方未公布此表按揭金额；未将不适用值当作零。历史档案最多30天重新核查；source_checked_at记录实际来源核查时间，非发布日期。
 
@@ -1375,9 +1375,9 @@
 
 - 名称：收据／解除按揭／解除押记文书登记宗数
 - 含义：收据／解除按揭／解除押记文书宗数；不能直接从新按揭宗数相减为购房贷款。
-- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Published；标记：`无`。
-- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
+- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Published；标记：`无`。
+- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
 - 源表／计算表：Consolidated Monthly Statistics, Table 1；字段／公式：Total Number of Urban & New Territories deeds received for registration for Receipts/Discharges/Releases。
 - 口径备注：统计送交登记的文书份数，不是有按揭住宅成交宗数或独立物业数。覆盖住宅、非住宅及土地，未区分银行与非银行、购房与再融资，不能减去银行购房按揭以推算非银行按揭。解除按揭等文书不是新按揭的相反流量，不能相减推算购房按揭。登记月通常滞后文书签立时间；市区及新界分项加总，已核对来源提供的合计。官方未公布此表按揭金额；未将不适用值当作零。历史档案最多30天重新核查；source_checked_at记录实际来源核查时间，非发布日期。
 
@@ -1385,9 +1385,9 @@
 
 - 名称：全物业按揭／法定押记文书登记宗数
 - 含义：LR 第 5、6 项合计的全物业按揭／法定押记文书宗数；并非独立贷款或住宅套数。
-- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Published；标记：`无`。
-- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
+- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Published；标记：`无`。
+- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
 - 源表／计算表：Consolidated Monthly Statistics, Table 1；字段／公式：Building Mortgages/Building Legal Charges + Other Mortgages/Legal Charges; Urban + New Territories。
 - 口径备注：统计送交登记的文书份数，不是有按揭住宅成交宗数或独立物业数。覆盖住宅、非住宅及土地，未区分银行与非银行、购房与再融资，不能减去银行购房按揭以推算非银行按揭。解除按揭等文书不是新按揭的相反流量，不能相减推算购房按揭。登记月通常滞后文书签立时间；市区及新界分项加总，已核对来源提供的合计。官方未公布此表按揭金额；未将不适用值当作零。历史档案最多30天重新核查；source_checked_at记录实际来源核查时间，非发布日期。
 
@@ -1395,9 +1395,9 @@
 
 - 名称：其他按揭／法定押记文书登记宗数
 - 含义：其他按揭／法定押记文书宗数，跨住宅、非住宅及土地。
-- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
-- 最新记录（2026-10-31）状态：Published；标记：`无`。
-- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1026/t1.json)
+- 单位：`deeds`；频率：`M`；非空值范围：2002-01-31 — 2026-11-30。
+- 最新记录（2026-11-30）状态：Published；标记：`无`。
+- 最新记录来源：香港土地注册处。[来源 1](https://www.landreg.gov.hk/json/monthly_stat/stat1126/t1.json)
 - 源表／计算表：Consolidated Monthly Statistics, Table 1；字段／公式：Total Number of Urban & New Territories deeds received for registration for Other Mortgages/Legal Charges。
 - 口径备注：统计送交登记的文书份数，不是有按揭住宅成交宗数或独立物业数。覆盖住宅、非住宅及土地，未区分银行与非银行、购房与再融资，不能减去银行购房按揭以推算非银行按揭。解除按揭等文书不是新按揭的相反流量，不能相减推算购房按揭。登记月通常滞后文书签立时间；市区及新界分项加总，已核对来源提供的合计。官方未公布此表按揭金额；未将不适用值当作零。历史档案最多30天重新核查；source_checked_at记录实际来源核查时间，非发布日期。
 
@@ -1479,91 +1479,91 @@
 
 - 名称：Foreign currency M1
 - 含义：货币供应 M1 的外币部分，已折算为港元；月末存量，不是当月新增货币。M1 包括公众持有的法定纸币及硬币，以及客户在银行的活期存款。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m1_fc。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M1 - Foreign currency。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m1_hkd`
 
 - 名称：Hong Kong dollar M1
 - 含义：货币供应 M1 的港元部分；月末存量，不是当月新增货币。M1 包括公众持有的法定纸币及硬币，以及客户在银行的活期存款。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m1_hkd。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M1 - HK$。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m1_total`
 
 - 名称：All-currency M1
 - 含义：货币供应 M1 的所有货币合计；月末存量，不是当月新增货币。M1 包括公众持有的法定纸币及硬币，以及客户在银行的活期存款。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m1_total。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M1 - Total。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m2_fc`
 
 - 名称：Foreign currency M2
 - 含义：货币供应 M2 的外币部分，已折算为港元；月末存量，不是当月新增货币。M2 在 M1 上加入客户的银行储蓄和定期存款，以及银行体系以外持有的银行可转让存款证。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m2_fc。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M2 - Foreign currency。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m2_hkd`
 
 - 名称：Hong Kong dollar M2
 - 含义：货币供应 M2 的港元部分；月末存量，不是当月新增货币。M2 在 M1 上加入客户的银行储蓄和定期存款，以及银行体系以外持有的银行可转让存款证。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m2_hkd。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M2 - HK$。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m2_total`
 
 - 名称：All-currency M2
 - 含义：货币供应 M2 的所有货币合计；月末存量，不是当月新增货币。M2 在 M1 上加入客户的银行储蓄和定期存款，以及银行体系以外持有的银行可转让存款证。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m2_total。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M2 - Total。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m3_fc`
 
 - 名称：Foreign currency M3
 - 含义：货币供应 M3 的外币部分，已折算为港元；月末存量，不是当月新增货币。M3 在 M2 上加入客户在有限制牌照银行和接受存款公司的存款，以及银行体系以外持有的这些机构的可转让存款证。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m3_fc。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M3 - Foreign currency。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m3_hkd`
 
 - 名称：Hong Kong dollar M3
 - 含义：货币供应 M3 的港元部分；月末存量，不是当月新增货币。M3 在 M2 上加入客户在有限制牌照银行和接受存款公司的存款，以及银行体系以外持有的这些机构的可转让存款证。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m3_hkd。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M3 - HK$。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ### `hk_m3_total`
 
 - 名称：All-currency M3
 - 含义：货币供应 M3 的所有货币合计；月末存量，不是当月新增货币。M3 在 M2 上加入客户在有限制牌照银行和接受存款公司的存款，以及银行体系以外持有的这些机构的可转让存款证。[HKMA 定义](https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/)。
-- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/money/supply-adjusted?segment=new)
-- 源表／计算表：HKMA Monthly Statistical Bulletin Table 2.2.1 (adjusted, new series)；字段／公式：m3_total。
-- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. 
+- 单位：`HKD million`；频率：`M`；非空值范围：2002-01-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Monetary Authority。[来源 1](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261130e6a1.pdf)
+- 源表／计算表：Table 1A: Hong Kong Monetary Statistics；字段／公式：Money Supply: M3 - Total。
+- 口径备注：End-month money supply, not seasonally adjusted, new series since April 1997. M2/M3 HKD includes foreign-currency swap deposits; foreign currency excludes them. Foreign currency and all-currency totals are expressed in HKD million. Latest press-release table rounds amounts to whole HKD million; historical workbook may retain decimals.
 
 ## Macro / HIBOR_Daily
 
@@ -1571,9 +1571,9 @@
 
 - 名称：HIBOR 12 months
 - 含义：十二个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-11-27。
-- 最新记录（2026-11-27）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=11&day=27)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-02。
+- 最新记录（2026-12-02）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=2)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：12 Months。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1581,9 +1581,9 @@
 
 - 名称：HIBOR 1 month
 - 含义：一个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-11-27。
-- 最新记录（2026-11-27）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=11&day=27)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-02。
+- 最新记录（2026-12-02）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=2)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：1 Month。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1591,9 +1591,9 @@
 
 - 名称：HIBOR 1 week
 - 含义：一周期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-11-27。
-- 最新记录（2026-11-27）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=11&day=27)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-12-02。
+- 最新记录（2026-12-02）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=2)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：1 Week。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1601,9 +1601,9 @@
 
 - 名称：HIBOR 3 months
 - 含义：三个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-11-27。
-- 最新记录（2026-11-27）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=11&day=27)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-02。
+- 最新记录（2026-12-02）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=2)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：3 Months。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1611,9 +1611,9 @@
 
 - 名称：HIBOR 6 months
 - 含义：六个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-11-27。
-- 最新记录（2026-11-27）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=11&day=27)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-02。
+- 最新记录（2026-12-02）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=2)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：6 Months。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1631,9 +1631,9 @@
 
 - 名称：HIBOR Overnight
 - 含义：隔夜期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-11-27。
-- 最新记录（2026-11-27）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=11&day=27)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-12-02。
+- 最新记录（2026-12-02）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=2)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：Overnight。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1647,7 +1647,7 @@
 - 最新记录（2025-10-31）状态：Published；标记：`无`。
 - 最新记录来源：HSBC。[来源 1](https://www.hsbc.com.hk/investments/market-information/hk/lending-rate/)
 - 源表／计算表：见来源文件；字段／公式：HSBC Prime rate。
-- 口径备注：Rate effective from this date. HSBC current rate checked 2026-11-29; unchanged dates are not new rate changes.
+- 口径备注：Rate effective from this date. HSBC current rate checked 2026-12-02; unchanged dates are not new rate changes.
 
 ## Macro / Rates_Monthly
 
