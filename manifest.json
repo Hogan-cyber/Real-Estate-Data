@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T07:39:21.492512+00:00",
-  "observations": 75673,
+  "generated_at": "2026-12-03T12:22:08.657304+00:00",
+  "observations": 75703,
   "format": "parquet",
   "series": {
     "hk_all_building_sales_count": 299,
@@ -14,15 +14,15 @@
     "hk_bank_mortgage_purchase_drawn_count_estimate": 299,
     "hk_bank_mortgage_refinancing_amount_share": 299,
     "hk_bank_mortgage_refinancing_count_share": 299,
-    "hk_hibor_12m_daily": 6141,
-    "hk_hibor_1m": 298,
-    "hk_hibor_1m_daily": 6141,
-    "hk_hibor_1w_daily": 6141,
-    "hk_hibor_3m": 298,
-    "hk_hibor_3m_daily": 6141,
-    "hk_hibor_6m_daily": 6141,
-    "hk_hibor_9m_daily": 6118,
-    "hk_hibor_overnight_daily": 6141,
+    "hk_hibor_12m_daily": 6142,
+    "hk_hibor_1m": 299,
+    "hk_hibor_1m_daily": 6142,
+    "hk_hibor_1w_daily": 6142,
+    "hk_hibor_3m": 299,
+    "hk_hibor_3m_daily": 6142,
+    "hk_hibor_6m_daily": 6142,
+    "hk_hibor_9m_daily": 6139,
+    "hk_hibor_overnight_daily": 6142,
     "hk_m1_fc": 298,
     "hk_m1_hkd": 298,
     "hk_m1_total": 298,
@@ -74,7 +74,7 @@
     "hk_negative_equity_delinquency": 3,
     "hk_negative_equity_ltv": 40,
     "hk_negative_equity_unsecured_amount": 40,
-    "hk_prime_rate_hsbc": 298,
+    "hk_prime_rate_hsbc": 299,
     "hk_prime_rate_hsbc_effective": 33,
     "hk_residential_mortgage_amount_estimate": 299,
     "hk_residential_mortgage_count_estimate": 299,
@@ -168,6 +168,6 @@
     "rvd_vacancy_total_vacancy": 24,
     "rvd_vacancy_total_vacancy_unit": 24
   },
-  "bytes": 796256,
-  "sha256": "6b2ae49105a149fd4685c98235a7f00322acf9460855bd26e48393f658d98586"
+  "bytes": 795702,
+  "sha256": "38b48f17308389bdceb5845d81e9e7d8986771de777eb3b9ff1b4a884a5526a7"
 }
