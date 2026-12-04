@@ -1,6 +1,6 @@
 # 全部指标字典 / Complete indicator guide
 
-本次发布共 **163 个指标**；自动生成时间：`2026-12-03T12:22:08.657304+00:00`。
+本次发布共 **163 个指标**；自动生成时间：`2026-12-04T18:49:08.089972+00:00`。
 每个 ID 都有独立说明。日期范围只统计非空值；范围内仍可能缺期。
 官方数据与推算共存在同一数据集：用 status、flags、note 区分。
 
@@ -661,61 +661,61 @@
 
 - 名称：Completions — Class A (Completions)
 - 含义：私人住宅落成量：当年落成的单位数；当年部分数据的截止期见备注。范围：Class A (Completions)。
-- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Partial; Provisional；标记：`# Provisional figures (up to 30.09.2026).`。
+- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Partial; Provisional；标记：`# Provisional figures (up to 31.10.2026).`。
 - 最新记录来源：Rating and Valuation Department。[来源 1](https://www.rvd.gov.hk/datagovhk/Private_Domestic-Completions.csv)
 - 源表／计算表：completions；字段／公式：Class A (Completions)。
-- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-09-30; not a full-year total.
+- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-10-31; not a full-year total.
 
 ### `rvd_completions_class_b_completions`
 
 - 名称：Completions — Class B (Completions)
 - 含义：私人住宅落成量：当年落成的单位数；当年部分数据的截止期见备注。范围：Class B (Completions)。
-- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Partial; Provisional；标记：`# Provisional figures (up to 30.09.2026).`。
+- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Partial; Provisional；标记：`# Provisional figures (up to 31.10.2026).`。
 - 最新记录来源：Rating and Valuation Department。[来源 1](https://www.rvd.gov.hk/datagovhk/Private_Domestic-Completions.csv)
 - 源表／计算表：completions；字段／公式：Class B (Completions)。
-- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-09-30; not a full-year total.
+- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-10-31; not a full-year total.
 
 ### `rvd_completions_class_c_completions`
 
 - 名称：Completions — Class C (Completions)
 - 含义：私人住宅落成量：当年落成的单位数；当年部分数据的截止期见备注。范围：Class C (Completions)。
-- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Partial; Provisional；标记：`# Provisional figures (up to 30.09.2026).`。
+- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Partial; Provisional；标记：`# Provisional figures (up to 31.10.2026).`。
 - 最新记录来源：Rating and Valuation Department。[来源 1](https://www.rvd.gov.hk/datagovhk/Private_Domestic-Completions.csv)
 - 源表／计算表：completions；字段／公式：Class C (Completions)。
-- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-09-30; not a full-year total.
+- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-10-31; not a full-year total.
 
 ### `rvd_completions_class_d_completions`
 
 - 名称：Completions — Class D (Completions)
 - 含义：私人住宅落成量：当年落成的单位数；当年部分数据的截止期见备注。范围：Class D (Completions)。
-- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Partial; Provisional；标记：`# Provisional figures (up to 30.09.2026).`。
+- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Partial; Provisional；标记：`# Provisional figures (up to 31.10.2026).`。
 - 最新记录来源：Rating and Valuation Department。[来源 1](https://www.rvd.gov.hk/datagovhk/Private_Domestic-Completions.csv)
 - 源表／计算表：completions；字段／公式：Class D (Completions)。
-- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-09-30; not a full-year total.
+- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-10-31; not a full-year total.
 
 ### `rvd_completions_class_e_completions`
 
 - 名称：Completions — Class E (Completions)
 - 含义：私人住宅落成量：当年落成的单位数；当年部分数据的截止期见备注。范围：Class E (Completions)。
-- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Partial; Provisional；标记：`# Provisional figures (up to 30.09.2026).`。
+- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Partial; Provisional；标记：`# Provisional figures (up to 31.10.2026).`。
 - 最新记录来源：Rating and Valuation Department。[来源 1](https://www.rvd.gov.hk/datagovhk/Private_Domestic-Completions.csv)
 - 源表／计算表：completions；字段／公式：Class E (Completions)。
-- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-09-30; not a full-year total.
+- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-10-31; not a full-year total.
 
 ### `rvd_completions_total_completions`
 
 - 名称：Completions — Total (Completions)
 - 含义：私人住宅落成量：当年落成的单位数；当年部分数据的截止期见备注。范围：Total (Completions)。
-- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-09-30。
-- 最新记录（2026-09-30）状态：Partial; Provisional；标记：`# Provisional figures (up to 30.09.2026).`。
+- 单位：`dwellings`；频率：`A`；非空值范围：2002-12-31 — 2026-10-31。
+- 最新记录（2026-10-31）状态：Partial; Provisional；标记：`# Provisional figures (up to 31.10.2026).`。
 - 最新记录来源：Rating and Valuation Department。[来源 1](https://www.rvd.gov.hk/datagovhk/Private_Domestic-Completions.csv)
 - 源表／计算表：completions；字段／公式：Total (Completions)。
-- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-09-30; not a full-year total.
+- 口径备注：Official RVD CSV. Supply definitions follow the table-specific data dictionary (https://www.rvd.gov.hk/datagovhk/Data_Dic.pdf) and historical table footnotes (https://www.rvd.gov.hk/doc/en/statistics/private_domestic.xls): figures from 2003 onwards exclude village houses. The generic Technical Notes (https://www.rvd.gov.hk/doc/en/statistics/15_technotes.pdf) instead state 2002; do not treat 2002 and 2003 as safely like-for-like coverage. Completion figures from 2025 onwards include subsidised sale flats under the Starter Homes for Hong Kong Residents (SH) projects. Year-to-date through 2026-10-31; not a full-year total.
 
 ### `rvd_stock_class_a_stock`
 
@@ -1571,9 +1571,9 @@
 
 - 名称：HIBOR 12 months
 - 含义：十二个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-03。
-- 最新记录（2026-12-03）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=3)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-04。
+- 最新记录（2026-12-04）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=4)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：12 Months。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1581,9 +1581,9 @@
 
 - 名称：HIBOR 1 month
 - 含义：一个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-03。
-- 最新记录（2026-12-03）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=3)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-04。
+- 最新记录（2026-12-04）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=4)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：1 Month。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1591,9 +1591,9 @@
 
 - 名称：HIBOR 1 week
 - 含义：一周期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-12-03。
-- 最新记录（2026-12-03）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=3)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-12-04。
+- 最新记录（2026-12-04）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=4)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：1 Week。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1601,9 +1601,9 @@
 
 - 名称：HIBOR 3 months
 - 含义：三个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-03。
-- 最新记录（2026-12-03）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=3)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-04。
+- 最新记录（2026-12-04）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=4)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：3 Months。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1611,9 +1611,9 @@
 
 - 名称：HIBOR 6 months
 - 含义：六个月期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-03。
-- 最新记录（2026-12-03）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=3)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2002-01-02 — 2026-12-04。
+- 最新记录（2026-12-04）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=4)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：6 Months。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1631,9 +1631,9 @@
 
 - 名称：HIBOR Overnight
 - 含义：隔夜期香港银行同业拆息；逐日公布的定盘利率。数值按年利率百分数表示。
-- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-12-03。
-- 最新记录（2026-12-03）状态：Published；标记：`无`。
-- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=3)
+- 单位：`% p.a.`；频率：`D`；非空值范围：2006-01-03 — 2026-12-04。
+- 最新记录（2026-12-04）状态：Published；标记：`无`。
+- 最新记录来源：Hong Kong Association of Banks。[来源 1](https://www.hkab.org.hk/api/hibor?year=2026&month=12&day=4)
 - 源表／计算表：HKAB HKD Interest Settlement Rates at 11:15；字段／公式：Overnight。
 - 口径备注：Official HKAB 11:15 fixing for this business day; no weekend/holiday filling.
 
@@ -1647,7 +1647,7 @@
 - 最新记录（2025-10-31）状态：Published；标记：`无`。
 - 最新记录来源：HSBC。[来源 1](https://www.hsbc.com.hk/investments/market-information/hk/lending-rate/)
 - 源表／计算表：见来源文件；字段／公式：HSBC Prime rate。
-- 口径备注：Rate effective from this date. HSBC current rate checked 2026-12-03; unchanged dates are not new rate changes.
+- 口径备注：Rate effective from this date. HSBC current rate checked 2026-12-05; unchanged dates are not new rate changes.
 
 ## Macro / Rates_Monthly
 
