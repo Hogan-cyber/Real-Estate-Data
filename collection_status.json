@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "start": "2002-01",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-11",
   "mode": "live collection",
-  "generated_at": "2026-12-05T18:41:38.219689+00:00",
-  "observations": 75709,
+  "generated_at": "2026-12-11T03:16:50.263742+00:00",
+  "observations": 75744,
   "series": 163,
   "workbook": "HK_Residential_Data.xlsx",
   "source_runs": [
@@ -15,7 +15,7 @@
     },
     {
       "source": "landreg",
-      "observations": 3285,
+      "observations": 3289,
       "status": "Collected"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "source": "rates",
-      "observations": 43927,
+      "observations": 43958,
       "status": "Collected"
     },
     {
@@ -40,21 +40,19 @@
   "errors": [],
   "rate_release_notes": [],
   "hkma_collection": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-11",
     "survey": {
       "latest_announced_period": "2026-10",
       "first_period": "2001-12",
       "last_period": "2026-10",
       "observations": 5547,
       "source_counts": {
-        "api": 5514,
+        "api": 5547,
         "workbook": 0,
-        "pdf": 33,
+        "pdf": 0,
         "retained": 0
       },
-      "recovery_events": [
-        "Official workbook used for API/history gaps"
-      ],
+      "recovery_events": [],
       "errors": []
     },
     "money": {
@@ -63,14 +61,12 @@
       "last_period": "2026-10",
       "observations": 2691,
       "source_counts": {
-        "api": 2682,
+        "api": 2691,
         "workbook": 0,
-        "pdf": 9,
+        "pdf": 0,
         "retained": 0
       },
-      "recovery_events": [
-        "Official workbook used for API/history gaps"
-      ],
+      "recovery_events": [],
       "errors": []
     },
     "negative": {
