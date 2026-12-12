@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T03:16:50.263742+00:00",
+  "generated_at": "2026-12-12T03:06:18.318167+00:00",
   "observations": 75744,
   "format": "parquet",
   "series": {
@@ -168,6 +168,6 @@
     "rvd_vacancy_total_vacancy": 24,
     "rvd_vacancy_total_vacancy_unit": 24
   },
-  "bytes": 795667,
-  "sha256": "5f315b0678faef0905183487ee56d65e61057b8fdb92a760af3cd52915ab2f9a"
+  "bytes": 795742,
+  "sha256": "fd2d51f46ad2e2b34e7ce95d773a5c40dcacc60006f4e3c4ac2ae037ff817cf6"
 }
