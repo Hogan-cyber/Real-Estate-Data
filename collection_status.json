@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "start": "2002-01",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-15",
   "mode": "live collection",
-  "generated_at": "2026-12-13T01:52:52.696624+00:00",
-  "observations": 75744,
+  "generated_at": "2026-12-15T07:26:10.316478+00:00",
+  "observations": 75756,
   "series": 163,
   "workbook": "HK_Residential_Data.xlsx",
   "source_runs": [
@@ -25,7 +25,7 @@
     },
     {
       "source": "rates",
-      "observations": 43958,
+      "observations": 43970,
       "status": "Collected"
     },
     {
@@ -40,7 +40,7 @@
   "errors": [],
   "rate_release_notes": [],
   "hkma_collection": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-15",
     "survey": {
       "latest_announced_period": "2026-10",
       "first_period": "2001-12",
