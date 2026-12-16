@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T07:26:10.316478+00:00",
-  "observations": 75756,
+  "generated_at": "2026-12-16T04:42:37.883142+00:00",
+  "observations": 75762,
   "format": "parquet",
   "series": {
     "hk_all_building_sales_count": 299,
@@ -14,15 +14,15 @@
     "hk_bank_mortgage_purchase_drawn_count_estimate": 299,
     "hk_bank_mortgage_refinancing_amount_share": 299,
     "hk_bank_mortgage_refinancing_count_share": 299,
-    "hk_hibor_12m_daily": 6150,
+    "hk_hibor_12m_daily": 6151,
     "hk_hibor_1m": 299,
-    "hk_hibor_1m_daily": 6150,
-    "hk_hibor_1w_daily": 6150,
+    "hk_hibor_1m_daily": 6151,
+    "hk_hibor_1w_daily": 6151,
     "hk_hibor_3m": 299,
-    "hk_hibor_3m_daily": 6150,
-    "hk_hibor_6m_daily": 6150,
+    "hk_hibor_3m_daily": 6151,
+    "hk_hibor_6m_daily": 6151,
     "hk_hibor_9m_daily": 6139,
-    "hk_hibor_overnight_daily": 6150,
+    "hk_hibor_overnight_daily": 6151,
     "hk_m1_fc": 298,
     "hk_m1_hkd": 298,
     "hk_m1_total": 298,
@@ -168,6 +168,6 @@
     "rvd_vacancy_total_vacancy": 24,
     "rvd_vacancy_total_vacancy_unit": 24
   },
-  "bytes": 795719,
-  "sha256": "d317699f1216bb0ac199a0d115f0f2f5e0abe137a38d55fd0571cd406054d84d"
+  "bytes": 795822,
+  "sha256": "643f1d8efe98543221343724209be815a348249b911dbf020957ca660369cb84"
 }
